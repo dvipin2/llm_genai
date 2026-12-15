@@ -1,0 +1,22 @@
+prompt_id,prompt,baseline_response,tokens_generated,latency_sec,throughput_tok_s
+Prompt 1,"Under RBI Master Direction on KYC, when is a Regulated Entity mandatorily required to carry out KYC for a walk-in customer, and what is the threshold amount?","The Reserve Bank of India (RBI) has issued various guidelines and directions related to Know Your Customer (KYC) requirements, but specific details regarding mandatory KYC procedures for walk-in customers can vary based on the nature of the business and the type of transactions involved. 
+
+For regulated entities like banks or financial institutions, the RBI's Master Direction on KYC typically outlines the general principles and requirements for identifying and verifying customers. However, the exact thresholds and procedures for walk-in customers may not be explicitly detailed in the Master Direction.
+
+In general, for financial services, the RBI often mandates KYC procedures for high-value transactions, which could include certain thresholds such as:
+
+- For non-resident individuals, there might be a requirement to verify their identity and",150,88.7,1.69
+Prompt 2,"According to SEBI LODR Regulations, what is the requirement for publishing a QR code in newspaper advertisements for financial results?","The Securities and Exchange Board of India (SEBI) has specific regulations regarding the publication of financial information, including the use of QR codes in newspaper advertisements. The LODR (Listing Obligation and Disclosure Requirements) Regulations under SEBI mandate that certain disclosures must be made in a clear and conspicuous manner.
+
+For financial results, the requirement is to publish the financial statements and other relevant disclosures prominently in the advertisement. However, the use of QR codes alone does not meet the regulatory requirements. Instead, the QR code should be used to direct readers to a website or a section of the website where the full financial results are available.
+
+Here’s a summary of the key points:
+
+1. **Full Disclosure**: Financial results must be published in a prominent manner within the",150,65.23,2.3
+Prompt 3,What are the key objectives of the Basel III framework regarding bank regulatory capital and liquidity risk?,"The Basel III framework is an international set of regulations designed to strengthen global banking regulations and improve the stability of the financial system. It was introduced in 2010 as an update to the Basel II framework and aims to enhance the resilience of banks against financial shocks. Key objectives of Basel III regarding bank regulatory capital and liquidity risk include:
+
+### Regulatory Capital
+
+1. **Increase Minimum Capital Requirements**: Basel III raised the minimum capital requirements for banks, particularly for those considered systemically important. The new standards aim to ensure that banks have sufficient capital to absorb losses during adverse economic conditions.
+
+2. **Tiered Capital Structure**: Basel III introduced a more complex tiered capital structure, which includes Common Equity Tier 1 (CET1), Additional Tier",150,68.29,2.2
