@@ -1,0 +1,124 @@
+prompt_id,strategy,tokens,latency_sec,tok_per_sec,output
+Prompt 1,Greedy,150,5.06,29.64,"The Reserve Bank of India (RBI) has issued various guidelines related to Know Your Customer (KYC) requirements, but specific details regarding mandatory KYC procedures for walk-in customers can vary based on the type of regulated entity and the nature of the transaction. 
+
+For financial institutions and other regulated entities, the RBI's guidelines typically require KYC procedures for all customers, including walk-in customers, regardless of the transaction amount. However, there are certain thresholds that might apply to the types of transactions or account opening processes.
+
+Here are some general points:
+
+1. **General Requirement**: Financial institutions and other regulated entities must perform KYC procedures for all customers, including walk-in customers. This includes verifying the identity of the customer, understanding their business or transaction"
+Prompt 1,Beam Search,150,4.41,34.0,"Under the Reserve Bank of India (RBI) Master Direction on Know Your Customer (KYC), a Regulated Entity (RE) is required to carry out KYC procedures for walk-in customers under certain conditions. However, it's important to note that the specific requirements and thresholds can vary based on the nature of the business and the type of customer.
+
+### General KYC Requirements for Walk-In Customers:
+
+1. **Identification and Verification:**
+   - For walk-in customers, REs are required to verify the identity of the customer. This typically involves collecting and verifying documents such as identity proof (e.g., Aadhaar card, passport, voter ID, etc.) and address proof (e.g., utility bills, bank statements, etc.).
+
+2"
+Prompt 1,Top-K,150,4.21,35.59,"The Reserve Bank of India (RBI) has not issued a specific ""Master Direction"" on Know Your Customer (KYC) that mandates regulated entities to carry out KYC procedures for walk-in customers at a particular threshold amount. The KYC regulations under the RBI guidelines vary based on the nature of the business and the type of customer, and they typically apply to various types of businesses including banks, non-banking financial companies, and other financial institutions.
+
+The RBI's guidelines on KYC primarily focus on identifying and verifying the identity of customers and maintaining records of their transactions to prevent money laundering and other financial crimes. The extent and depth of KYC procedures can differ depending on factors such as:
+
+1. **Type of Business**: Different sectors have varying"
+Prompt 1,Top-P,150,4.15,36.16,"The Reserve Bank of India (RBI) has implemented various Know Your Customer (KYC) regulations through its guidelines and directions to ensure that financial institutions maintain high standards of customer identification and verification.
+
+Under the RBI's Master Direction on Know Your Customer (KYC), regulated entities (including banks, payment gateways, insurers, stock exchanges, and clearing corporations) are generally required to perform due diligence on customers who transact with them. However, the specific provisions regarding mandatory KYC for walk-in customers can vary depending on the nature of the transaction and the risk assessment of the transaction.
+
+Typically, for walk-in customers, there may not be a blanket mandate to carry out full KYC at the point of first interaction unless the entity deems it"
+Prompt 1,Temp 0.2,150,4.3,34.85,"The Reserve Bank of India (RBI) has not explicitly mandated that a regulated entity must conduct Know Your Customer (KYC) procedures for walk-in customers under its Master Direction on KYC. The RBI's guidelines generally emphasize the importance of KYC for high-value transactions rather than walk-in customers.
+
+However, it's important to note that the specific requirements can vary based on the type of regulated entity and the nature of the business. For instance, financial institutions like banks and non-banking financial companies (NBFCs) may have different KYC obligations depending on their risk assessment and the value of transactions they handle.
+
+For walk-in customers, the RBI typically focuses on higher-value transactions or those involving significant risks. This means that if a walk-in"
+Prompt 1,Temp 0.7,150,4.26,35.25,"The Reserve Bank of India (RBI) has not issued a specific ""Master Direction"" on Know Your Customer (KYC) that mandates regulated entities to carry out KYC procedures for walk-in customers at a particular threshold amount. The KYC regulations under the RBI guidelines vary based on the nature of the business and the type of customer, and they typically apply to various types of businesses including banks, non-banking financial companies, and other financial institutions.
+
+In general, for financial services providers, the requirement for KYC is more stringent for higher-risk customers, such as those with larger account balances or those involved in higher-risk transactions. For instance:
+
+1. **For Non-Banking Financial Companies (NBFCs):** The Reserve Bank of India"
+Prompt 1,Temp 1.2,150,4.22,35.55,"The Reserve Bank of India (RBI) has not issued a specific ""Master Direction"" on Know Your Customer (KYC) that mandates a particular threshold amount for a regulated entity to perform KYC procedures. However, the RBI guidelines provide guidance on the KYC requirements based on the risk assessment and categorization of the customer base.
+
+For regulated entities such as banks, NBFCs, payment gateways, etc., the KYC procedures need to be conducted based on the type of account opened or the services availed by the customer, rather than on an absolute monetary threshold. 
+
+Typically, the RBI's guidelines outline different levels of customer identification based on the level of risk associated with the type of business and the potential financial exposure to the institution"
+Prompt 2,Greedy,150,4.16,36.07,"The Securities and Exchange Board of India (SEBI) has specific regulations regarding the publication of financial information in various media, including newspapers. The LODR (Listing Obligation and Disclosure Requirements) Regulations under SEBI mandate that certain disclosures must be made in a transparent and accessible manner.
+
+Regarding the requirement for publishing a QR code in newspaper advertisements for financial results, it's important to note that while QR codes can be used to provide additional information, they are not specifically mandated by the LODR Regulations for financial results disclosures. However, if a company chooses to use a QR code to direct readers to more detailed financial information, they should ensure that this practice complies with all relevant regulatory requirements and guidelines.
+
+For precise compliance, companies should refer directly to the LOD"
+Prompt 2,Beam Search,150,4.27,35.1,"According to the Listing Obligations and Disclosure Requirements (LODR) regulations of the Securities and Exchange Board of India (SEBI), there is no specific requirement for publishing a QR code in newspaper advertisements for financial results. The regulations primarily focus on the disclosure of financial information and the manner in which such information is made available to the public.
+
+However, it's important to note that the use of QR codes can be beneficial for enhancing the accessibility and convenience of accessing financial information. If a company decides to use a QR code in their newspaper advertisements for financial results, they should ensure that the QR code leads to a reliable and easily accessible source of the financial information.
+
+For detailed and up-to-date information, it is advisable to refer to the official SEBI"
+Prompt 2,Top-K,150,4.18,35.86,"The Securities and Exchange Board of India (SEBI) has certain regulations related to the publication of financial results in the media, including newspapers, as part of its Listing Obligation and Disclosure Requirements (LODR). However, I don't have specific details on the exact requirements regarding QR codes for financial results directly from the LODR Regulations. 
+
+QR codes can be used to provide additional information to readers, such as access to detailed financial reports or interactive content. If you're looking for precise guidelines on this topic, it would be best to refer directly to the SEBI LODR Regulations or contact SEBI for clarification. 
+
+In general, if QR codes are used in connection with financial results, they should be designed and used in compliance with all relevant laws"
+Prompt 2,Top-P,150,4.15,36.12,"The Specific Emphasis on Listing Obligations of Domestic Reporting (SEBI LODR) regulations in India set guidelines for how listed companies should disclose their financial information and related matters to the stock exchanges. Regarding the publication of QR codes in newspaper advertisements for financial results, SEBI has no specific direct provision that mandates or requires the use of QR codes for such disclosures.
+
+However, it's important to note that SEBI regulations generally emphasize transparency and accessibility of financial information. A QR code can be useful as an interactive tool that allows investors to access the financial statements directly from their smartphones or tablets without needing to print out paper copies. This could enhance the accessibility and engagement of the disclosed information.
+
+In practice, listed companies might choose to include QR codes in their"
+Prompt 2,Temp 0.2,150,4.2,35.69,"The Securities and Exchange Board of India (SEBI) has specific regulations regarding the publication of financial information in newspapers, including the use of QR codes. The Listing Obligation and Disclosure Requirements (LODR) regulations require that when financial results are published in newspapers, they must be accompanied by a QR code that links to the detailed financial disclosures.
+
+Here are the key points related to QR codes under SEBI LODR:
+
+1. **QR Code Requirement**: Financial results published in newspapers must include a QR code. This QR code should link to the detailed financial disclosures available on the company's website or another designated platform.
+
+2. **Detailed Financial Disclosures**: The QR code should direct readers to a webpage where they can find the complete set of financial statements,"
+Prompt 2,Temp 0.7,150,4.19,35.79,"The Securities and Exchange Board of India (SEBI) has certain regulations related to the publication of financial results in the media, including newspapers, as part of its Listing Obligation and Disclosure Requirements (LODR). However, I don't have specific details on the exact requirements regarding QR codes for financial results directly from the LODR Regulations. 
+
+QR codes can be used to provide additional information to readers, such as access to detailed financial reports or interactive content. If you're looking for precise guidelines on this topic, it would be best to refer directly to the SEBI LODR Regulations or contact SEBI for clarification. 
+
+In general, if QR codes are used in connection with financial results, they should be designed and used in compliance with all relevant laws"
+Prompt 2,Temp 1.2,150,4.17,35.95,"The Specific Emphasis on Listing Obligations of Domestic Reverse Takeovers (SEBI LODR) regulations in India apply specifically to domestic reverse takeovers (LODRs), and they detail various disclosures that need to be made when an entity undergoes such a transaction.
+
+However, regarding the publication of a QR code in newspaper advertisements for financial results, the SEBI LODR regulations themselves do not provide specific requirements about how financial results should be published or whether QR codes are required. 
+
+That said, regulatory compliance generally means adhering to all applicable laws and guidelines, including those related to disclosure practices and media formats. If there is a need to ensure that financial results are accessible through a QR code in advertisements, this would likely be determined by the company"
+Prompt 3,Greedy,150,4.13,36.29,"The Basel III framework is an international set of regulations designed to strengthen global banking regulations and improve the stability of the financial system. It was introduced in 2010 as an update to the Basel II framework and aims to enhance the resilience of banks against financial shocks. Key objectives of Basel III regarding bank regulatory capital and liquidity risk include:
+
+### Regulatory Capital
+
+1. **Increase Minimum Capital Requirements**: Basel III raised the minimum capital requirements for banks, particularly for those considered systemically important. The new standards aim to ensure that banks have sufficient capital to absorb losses during adverse economic conditions.
+
+2. **Tiered Capital Structure**: Basel III introduced a more complex tiered capital structure, with Tier 1 capital (consisting primarily of common equity) being"
+Prompt 3,Beam Search,150,4.34,34.59,"The Basel III framework, established by the Basel Committee on Banking Supervision, is designed to enhance the stability of the global financial system by improving the quality and quantity of banks' regulatory capital and liquidity risk management. Here are the key objectives related to bank regulatory capital and liquidity risk under Basel III:
+
+### Regulatory Capital Objectives
+
+1. **Risk-Weighted Assets (RWA) Calculation:**
+   - Basel III introduced more advanced risk-weighted asset (RWA) methodologies, such as the Standardized Approach, Advanced Internal Ratings-Based (IRB) Approach, and the Foundation Internal Ratings-Based (IRB) Approach. These methods aim to better reflect the risk profile of a bank's assets and liabilities.
+
+2. **Common Equity Tier"
+Prompt 3,Top-K,150,4.21,35.61,"The Basel III framework is an update to the Basel II Capital Accord, designed to enhance the global regulatory standards for banks' risk management and capital adequacy. It aims to strengthen the financial stability of the system by improving the quality and quantity of capital that banks must hold against risks. Here are some of the key objectives related to bank regulatory capital and liquidity risk under Basel III:
+
+### Regulatory Capital Objectives
+
+1. **Higher Minimum Capital Requirements**: Basel III introduced more stringent minimum capital requirements for banks. The new capital ratios, particularly the Common Equity Tier 1 (CET1) ratio, were set at 4.5% for banks with less than $250 billion in assets and 6% for larger banks. Additionally, the"
+Prompt 3,Top-P,150,4.12,36.39,"The Basel III framework introduced several key objectives related to bank regulatory capital and liquidity risk to strengthen the resilience and stability of the global banking system following the financial crisis. Here are some of the main objectives:
+
+### Regulatory Capital Requirements
+
+1. **Increased Minimum Regulatory Capital Requirements**: Basel III increased the minimum regulatory capital requirements for banks across various types of capital components (core and supplementary) compared to the previous standards set by Basel II. The framework introduced higher minimum levels for core Tier 1, Tier 1, and total capital, which are critical for absorbing losses.
+
+2. **Capital Conservation Buffer**: Introduced a new requirement called the ""capital conservation buffer,"" adding another layer of capital above the minimum regulatory requirements. This buffer is currently at 2.5"
+Prompt 3,Temp 0.2,150,4.22,35.54,"The Basel III framework is an international set of regulations designed to strengthen global banking regulations and improve the stability of the financial system. It aims to enhance the quality and quantity of regulatory capital requirements, as well as introduce new liquidity standards to better protect depositors and taxpayers in case of bank failures. Here are some of the key objectives related to bank regulatory capital and liquidity risk under Basel III:
+
+### Regulatory Capital Objectives
+
+1. **Increase Risk-Weighted Assets (RWA) for Systemically Important Banks (SIBs):** Basel III introduces a new classification for banks based on their size, complexity, and interconnectedness with the broader economy. SIBs are subject to more stringent capital requirements than other banks.
+
+2. **Enhanced Tier"
+Prompt 3,Temp 0.7,150,4.2,35.7,"The Basel III framework is an update to the Basel II Capital Accord, designed to enhance the global regulatory standards for banks' risk management and capital adequacy. It aims to strengthen the financial stability of the system by improving the quality and quantity of capital that banks must hold against risks. Here are some of the key objectives related to bank regulatory capital and liquidity risk under Basel III:
+
+### Regulatory Capital Objectives
+
+1. **Higher Minimum Capital Requirements**: Basel III introduced more stringent minimum capital requirements for banks. The new capital ratios, particularly the Common Equity Tier 1 (CET1) ratio, were set at 4.5% for banks with less than $250 billion in assets and 6% for larger banks. Additionally, the"
+Prompt 3,Temp 1.2,150,4.17,35.98,"The Basel III framework introduced several key objectives related to bank regulatory capital and liquidity risk to strengthen the resilience and stability of the global banking system in response to the financial crisis of 2007-2008. Here are some of the key objectives:
+
+### Regulatory Capital Objectives
+
+1. **Incremental Amounts and Composition:**
+   - **Incremental Capital Requirements:** Basel III introduced new types of regulatory capital instruments such as Common Equity Tier 1 (CET1), Additional Tier 1 (AT1) capital, and Tier 2 capital to replace previous types like subordinated debt. The aim is to enhance the quality and quantity of capital held by banks.
+   - **Tiered Structure:** The framework aims for a"
