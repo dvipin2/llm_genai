@@ -1,0 +1,18 @@
+prompt_id,standard_tok_s,speculative_tok_s,speedup_x,exact_match_greedy,speculative_output
+Prompt 1,29.64,21.0,0.71,False,"The Reserve Bank of India (RBI) has issued various guidelines and directions related to Know Your Customer (KYC) requirements, but specific details regarding mandatory KYC procedures for walk-in customers can vary based on the nature of the business and the type of transactions involved. 
+
+For regulated entities like banks or financial institutions, the RBI's guidelines typically require KYC procedures for all customers, including walk-in customers, regardless of the transaction amount. The primary objective of KYC is to ensure that the entity knows who its customers are and that they are not engaging in activities that could be illegal or harmful.
+
+However, the exact thresholds and procedures can differ between different types of businesses and services. For instance:
+
+1. **Banks and Financial Institutions**: Generally"
+Prompt 2,36.07,24.27,0.67,False,"The Securities and Exchange Board of India (SEBI) has specific regulations regarding the publication of financial information in various media, including newspapers. The LODR (Listing Obligation and Disclosure Requirements) Regulations under SEBI mandate that certain disclosures must be made in a transparent and accessible manner.
+
+Regarding the requirement for publishing a QR code in newspaper advertisements for financial results, it's important to note that while QR codes can be used to provide additional information, they are not specifically mandated by the LODR Regulations for financial results disclosures. However, if a company chooses to use a QR code to direct readers to more detailed financial information, they should ensure that this practice complies with all relevant regulatory requirements.
+
+For instance, companies might want to include a QR code linking to"
+Prompt 3,36.29,18.23,0.5,False,"The Basel III framework is an international standard set by the Basel Committee on Banking Supervision to enhance the stability of the global financial system. It introduces several key objectives related to bank regulatory capital and liquidity risk to ensure that banks have sufficient capital to absorb losses during adverse economic conditions and maintain adequate liquidity to meet their short-term obligations.
+
+### Key Objectives Regarding Regulatory Capital
+
+1. **Minimum Capital Requirements**: Basel III sets minimum capital requirements for banks, which include both common equity tier 1 (CET1) and total capital. The CET1 ratio must be at least 4.5%, and the total capital ratio must be at least 6%. These ratios are designed to ensure that banks have enough capital to withstand significant losses without needing to rely"
